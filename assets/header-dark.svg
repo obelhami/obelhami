@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="232" viewBox="0 0 800 232" fill="none" role="img" aria-label="Omar Belhamid — Software Engineer, Full-Stack Development, Backend Engineering">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="800" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1017"/>
+      <stop offset="55%" stop-color="#11141c"/>
+      <stop offset="100%" stop-color="#151924"/>
+    </linearGradient>
+    <radialGradient id="glow-dark" cx="82%" cy="18%" r="54%">
+      <stop offset="0%" stop-color="#2997ff" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#30d158" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0d1017" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pitch-fade-dark" x1="480" y1="0" x2="780" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.065"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.13"/>
+    </linearGradient>
+    <clipPath id="card-clip-dark">
+      <rect x="1" y="1" width="798" height="230" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <!-- Card base -->
+  <rect x="1" y="1" width="798" height="230" rx="16" fill="url(#bg-dark)"/>
+  <g clip-path="url(#card-clip-dark)">
+    <rect x="1" y="1" width="798" height="230" fill="url(#glow-dark)"/>
+
+    <!-- Subtle architectural pitch geometry (portfolio visual tie-in) -->
+    <g stroke="url(#pitch-fade-dark)" stroke-width="1" fill="none">
+      <line x1="500" y1="18" x2="799" y2="18"/>
+      <line x1="658" y1="18" x2="658" y2="191"/>
+      <circle cx="658" cy="105" r="44"/>
+      <rect x="734" y="49" width="65" height="112"/>
+      <rect x="766" y="77" width="33" height="56"/>
+      <path d="M 734 80 A 28 28 0 0 0 734 130"/>
+    </g>
+    <circle cx="658" cy="105" r="2.2" fill="#2997ff" fill-opacity="0.34"/>
+    <circle cx="753" cy="105" r="1.7" fill="#ffffff" fill-opacity="0.18"/>
+  </g>
+  <rect x="1" y="1" width="798" height="230" rx="16" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+
+  <!-- Top Row: OB Monogram + School Breadcrumb -->
+  <g transform="translate(32, 24)">
+    <rect width="32" height="32" rx="8" fill="#18191e" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+    <circle cx="7" cy="7" r="1.6" fill="#2997ff"/>
+    <text x="16" y="20.5" text-anchor="middle" fill="#f5f5f7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="11.5" letter-spacing="-0.4">OB</text>
+  </g>
+  <text x="74" y="44" fill="#737887" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" letter-spacing="1">1337 – UM6P  ·  42 NETWORK  ·  MOROCCO</text>
+
+  <!-- Top-Right: Availability Pill -->
+  <g transform="translate(576, 26)">
+    <rect width="192" height="28" rx="14" fill="#141822" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+    <circle cx="16" cy="14" r="5.8" fill="#30d158" fill-opacity="0.18"/>
+    <circle cx="16" cy="14" r="3" fill="#30d158"/>
+    <text x="28" y="18" fill="#d4d7e0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Open to Engineering Roles</text>
+  </g>
+
+  <!-- Main Editorial Lockup -->
+  <text x="32" y="98" fill="#f5f5f7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="600" letter-spacing="-0.7">Omar Belhamid</text>
+
+  <text x="32" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">
+    <tspan fill="#2997ff">Software Engineer</tspan>
+    <tspan fill="#525866">  ·  </tspan>
+    <tspan fill="#d4d7e0">Full-Stack Development</tspan>
+    <tspan fill="#525866">  ·  </tspan>
+    <tspan fill="#d4d7e0">Backend Engineering</tspan>
+  </text>
+
+  <text x="32" y="148" fill="#a2a6b2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" font-weight="400">Designing reliable backend architectures, relational data models, and full-stack</text>
+  <text x="32" y="167" fill="#a2a6b2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" font-weight="400">web applications — grounded in UNIX systems fundamentals and clean design.</text>
+
+  <!-- Subtle Footer Hairline & Signature -->
+  <line x1="32" y1="191" x2="768" y2="191" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1"/>
+  <text x="32" y="212" fill="#737887" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8">Built like a system. Played with vision.</text>
+  <text x="768" y="212" text-anchor="end" fill="#737887" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8">#10  ·  omar-belhamid.me</text>
+</svg>
